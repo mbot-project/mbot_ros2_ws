@@ -83,3 +83,9 @@ ros2 run rqt_image_view rqt_image_view
     ```
     - This will also publish AprilTag detection results on `/detections`
 
+- To launch the vision pipeline plus box detection (needs `mbot_bringup` running for the camera TF):
+    ```bash
+    ros2 launch mbot_vision box_detection.launch.py
+    ```
+    - Publishes `/boxes` (`mbot_interfaces/BoxArray`) and `/boxes/markers`
+    - Box size and output frame are set in `config/box_detector.yaml`
