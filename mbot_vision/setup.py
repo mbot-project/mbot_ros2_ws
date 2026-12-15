@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'calibration_marker = mbot_vision.calibration_marker:main',
             'apriltag_photo_capture = mbot_vision.apriltag_photo_capture:main',
+            'box_detector = mbot_vision.box_detector:main',
         ],
     },
 )

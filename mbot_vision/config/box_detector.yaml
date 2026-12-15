@@ -1,0 +1,17 @@
+box_detector:
+  ros__parameters:
+    output_frame: base_footprint
+    box_tag_ids: [1, 2, 3, 4, 5, 6, 7, 8]
+    tag_size: 0.054
+    use_inner_tags: true
+    inner_tag_size: 0.0108
+
+    # measure the real boxes
+    box_fork_length: 0.10   # between the two fork sides (m)
+    box_width: 0.10         # between the other two sides (m)
+
+    approach_distance: 0.30
+    merge_distance: 0.10
+    max_distance: 2.0
+    max_reprojection_error: 3.0
+    tf_timeout: 0.5
