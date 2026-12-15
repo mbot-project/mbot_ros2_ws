@@ -74,7 +74,7 @@ def generate_launch_description():
             description='Use simulation clock instead of system clock'),
         DeclareLaunchArgument(
             'launch_forklift',
-            default_value='true',
+            default_value='false',
             description='Launch the forklift servo node'),
         
         robot_state_publisher_node,
