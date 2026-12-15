@@ -20,6 +20,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Pose2DArray.msg"
   "msg/Box.msg"
   "msg/BoxArray.msg"
+  "action/MoveForklift.action"
   DEPENDENCIES builtin_interfaces geometry_msgs std_msgs
 )
 

@@ -1,0 +1,13 @@
+# Goal
+uint8 LOW = 0
+uint8 HIGH = 1
+uint8 target_height
+---
+# Result
+bool success
+int32 final_position
+string message
+---
+# Feedback
+int32 current_position
+int32 target_position
